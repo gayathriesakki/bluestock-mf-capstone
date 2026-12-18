@@ -2,8 +2,11 @@
 import pandas as pd
 import os
 
+# Get the project folder location
+project_folder = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 # Project data folder location
-data_folder = "../data/raw"
+data_folder = os.path.join(project_folder, "data", "raw")
 
 # Check whether folder exists
 if not os.path.exists(data_folder):
@@ -13,7 +16,10 @@ else:
     print("=" * 60)
 
     # Read all CSV files
-    csv_files = [file for file in os.listdir(data_folder) if file.endswith(".csv")]
+    csv_files = [
+        file for file in os.listdir(data_folder)
+        if file.lower().endswith(".csv")
+    ]
 
     print("Total CSV files found:", len(csv_files))
 

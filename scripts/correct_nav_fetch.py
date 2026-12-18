@@ -4,7 +4,13 @@ import pandas as pd
 import os
 import time
 
-output_folder = "../data/raw"
+# Get project folder location
+project_folder = os.path.dirname(
+    os.path.dirname(os.path.abspath(__file__))
+)
+
+# Output folder
+output_folder = os.path.join(project_folder, "data", "raw")
 
 schemes = {
     "SBI_Large_Cap": "119598",
@@ -36,9 +42,10 @@ for fund_name, scheme_code in schemes.items():
         df = pd.DataFrame(data["data"])
         df["nav"] = pd.to_numeric(df["nav"], errors="coerce")
 
+        # Save using a new filename to protect existing CSV files
         output_file = os.path.join(
             output_folder,
-            f"{fund_name}_nav.csv"
+            f"updated_{fund_name}_nav.csv"
         )
 
         df.to_csv(output_file, index=False)

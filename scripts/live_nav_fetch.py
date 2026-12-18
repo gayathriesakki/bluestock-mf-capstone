@@ -3,8 +3,13 @@ import requests
 import pandas as pd
 import os
 
+# Get project folder location
+project_folder = os.path.dirname(
+    os.path.dirname(os.path.abspath(__file__))
+)
+
 # Output folder
-output_folder = "../data/raw"
+output_folder = os.path.join(project_folder, "data", "raw")
 
 # Mutual Fund API
 scheme_code = "125497"
@@ -50,3 +55,4 @@ except requests.exceptions.RequestException as e:
 
 except Exception as e:
     print("\nError:", e)
+
