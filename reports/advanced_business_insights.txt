@@ -1,0 +1,25 @@
+
+ADVANCED MUTUAL FUND ANALYTICS - BUSINESS INSIGHTS
+
+1. HIGHEST DOWNSIDE RISK
+Fund: SBI Small Cap Fund - Direct Plan - Growth
+VaR 95%: -2.69%
+
+2. LOWEST DOWNSIDE RISK
+Fund: ICICI Pru Liquid Fund - Regular - Growth
+VaR 95%: -0.02%
+
+3. SIP CONTINUITY
+Active Investors: 2433
+At Risk Investors: 1116
+Discontinued Investors: 1213
+
+4. INVESTOR COHORT RETENTION
+January 2024 Month 1 Retention: 34.24%
+February 2024 Month 1 Retention: 35.96%
+
+5. SECTOR CONCENTRATION
+Highest HHI: Axis Bluechip Fund - Regular - Growth (2968.28)
+Lowest HHI: UTI Mid Cap Fund - Regular - Growth (1240.70)
+
+Note: Findings are based on historical dataset analysis.
